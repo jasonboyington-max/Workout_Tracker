@@ -1,5 +1,5 @@
 // Bump CACHE_VERSION whenever you change any app file so installed copies pick up the update.
-const CACHE_VERSION = 'recomp-v2';
+const CACHE_VERSION = 'recomp-v3';
 const APP_SHELL = [
   './',
   './index.html',
